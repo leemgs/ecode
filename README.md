@@ -1,5 +1,7 @@
 # ecode
 
+> **Fork snapshot:** This branch contains only the upstream README and license; it does not contain the editor implementation, build files, or executable binaries. The build and configuration instructions below refer to the upstream project rather than to this checkout. The original documentation is retained for reference.
+
 *ecode* is a lightweight multi-platform code editor designed for modern hardware with a focus on
 responsiveness and performance. It has been developed with the hardware-accelerated [eepp GUI](https://github.com/SpartanJ/eepp/),
 which provides the core technology for the editor. The project comes as the first serious project using
